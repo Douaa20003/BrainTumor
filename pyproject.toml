@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain-tumor-ai"
+version = "0.1.0"
+description = "Academic research prototype for multimodal brain tumor segmentation."
+requires-python = ">=3.11,<3.13"
+readme = "README.md"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+local = [
+    "matplotlib>=3.7",
+    "nibabel>=5.2",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "simpleitk>=2.3",
+]
+deep-learning = [
+    "monai>=1.3",
+    "torch>=2.2",
+]
+app = [
+    "streamlit>=1.32",
+]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.setuptools.packages.find]
+where = ["src"]

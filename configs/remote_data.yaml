@@ -1,0 +1,8 @@
+dataset_edition: pending_official_selection
+source_provider: synapse
+raw_root: /content/brain-tumor-data/raw
+processed_root: /content/drive/MyDrive/BrainTumor-AI/data/processed
+manifest_path: /content/drive/MyDrive/BrainTumor-AI/data/manifest.jsonl
+splits_path: /content/drive/MyDrive/BrainTumor-AI/data/splits.json
+download_policy: temporary_cloud_only
+local_download_allowed: false

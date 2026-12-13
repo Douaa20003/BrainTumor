@@ -1,0 +1,5 @@
+model: nnunet
+dataset_id: 501
+configuration: 3d_fullres
+fold: 0
+dataset_edition: pending_official_selection
