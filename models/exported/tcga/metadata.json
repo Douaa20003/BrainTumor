@@ -1,0 +1,11 @@
+{
+    "seed": 42,
+    "feature_count": 100,
+    "cv_folds": 5,
+    "selected_models": {
+        "IDH": "LogisticRegression",
+        "MGMT": "LogisticRegression",
+        "GRADE": "RandomForest"
+    },
+    "test_evaluation": "single final evaluation"
+}

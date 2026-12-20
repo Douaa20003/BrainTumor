@@ -43,3 +43,9 @@ reports/generated/*
 .vscode/
 *.log
 .DS_Store
+
+# Explicitly versioned trained model artifacts
+!models/exported/tcga/
+!models/exported/tcga/*
+!models/checkpoints/irm_3d/
+!models/checkpoints/irm_3d/*
