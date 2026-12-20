@@ -49,3 +49,7 @@ reports/generated/*
 !models/exported/tcga/*
 !models/checkpoints/irm_3d/
 !models/checkpoints/irm_3d/*
+
+# Explicitly versioned 2D MRI model artifacts
+!models/checkpoints/irm_2d/
+!models/checkpoints/irm_2d/*
