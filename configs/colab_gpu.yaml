@@ -1,0 +1,6 @@
+environment: colab_gpu
+data_root: /content/brain-tumor-data
+artifacts_root: /content/drive/MyDrive/BrainTumor-AI/results
+device: auto
+allow_remote_dataset: true
+max_workers: 2

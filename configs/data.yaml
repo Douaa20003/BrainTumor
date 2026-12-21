@@ -1,0 +1,9 @@
+dataset_edition: pending_official_selection
+modalities: [T1, T1ce, T2, FLAIR]
+regions: [WT, TC, ET]
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  seed: 42
+local_dataset_allowed: false
