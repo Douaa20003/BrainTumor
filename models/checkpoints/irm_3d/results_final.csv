@@ -1,0 +1,5 @@
+modele,AUC_cv,AUC_test,IC95_test,F1_test
+CNN seul,0.955,0.915,0.806-0.984,0.849
+clinique seule,0.951,0.908,0.815-0.975,0.854
+FUSION clinique + CNN,0.978,0.934,0.849-0.991,0.883
+clinique + features IRM + CNN,0.981,0.942,0.858-0.996,0.892

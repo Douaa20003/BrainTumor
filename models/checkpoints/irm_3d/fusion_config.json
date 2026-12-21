@@ -1,0 +1,15 @@
+{
+ "fusion_columns": [
+  "age",
+  "sex",
+  "mgmt_indeterminate",
+  "mgmt_negative",
+  "mgmt_positive",
+  "mgmt_unknown",
+  "logit_cnn"
+ ],
+ "auc_A_tcga": 0.9476,
+ "auc_B_ucsf": 0.934,
+ "w_A": 0.504,
+ "w_B": 0.496
+}

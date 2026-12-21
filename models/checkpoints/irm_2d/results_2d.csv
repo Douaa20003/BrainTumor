@@ -1,0 +1,4 @@
+modele,AUC_cv_moy,std,AUC_global
+Biomarqueurs seuls,0.72,0.125,0.713
+CNN 2D seul,0.476,0.054,0.475
+FUSION biomarqueurs + CNN 2D,0.72,0.121,0.707
