@@ -43,6 +43,7 @@ FEATURES = [
 SEARCH_CONTENT = [
     ("Accueil", "Présentation de Brain Council AI et accès aux comptes", "accueil hero connexion inscription", "#accueil"),
     ("À propos", "Objectif du prototype et limites de l’analyse", "recherche prototype limites méthodes", "#apropos"),
+    ("Équipe", "Responsabilités en données, apprentissage et évaluation", "équipe medical data engineer deep learning evaluation application", "#equipe"),
     ("Fonctionnalités", "Carrousels et aperçu des modalités disponibles", "fonctionnalites irm 2d irm 3d biomarqueurs tcga fusion assistant", "#fonctionnalites"),
     ("Contact", "Formulaire et coordonnées de contact", "contact message email", "#contact"),
     ("IRM 2D", "Exploration d’images cérébrales en deux dimensions", "image mri irm 2d scanner", "#fonctionnalites"),

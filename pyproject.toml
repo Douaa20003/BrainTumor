@@ -7,7 +7,7 @@ version = "0.1.0"
 description = "Brain Council AI research application"
 requires-python = ">=3.11,<3.13"
 readme = "README.md"
-dependencies = ["numpy>=1.24", "streamlit>=1.32", "pandas>=2.0", "joblib>=1.3", "scikit-learn>=1.3"]
+dependencies = ["numpy>=1.24", "streamlit>=1.32", "pandas>=2.0", "joblib>=1.3", "scikit-learn>=1.3", "bcrypt>=4.1"]
 [project.optional-dependencies]
 medical = ["nibabel>=5.2", "torch>=2.2", "monai>=1.3"]
 mcp = ["mcp>=1.0"]
