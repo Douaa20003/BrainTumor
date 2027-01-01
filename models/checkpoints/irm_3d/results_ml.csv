@@ -1,0 +1,10 @@
+jeu,modele,AUC_cv,std_cv,AUC_test,F1_test
+clinique,LR,0.951,0.022,0.908,0.854
+clinique,RF,0.936,0.032,0.861,0.819
+clinique,XGB,0.936,0.031,0.87,0.825
+IRM,LR,0.956,0.021,0.925,0.858
+IRM,RF,0.944,0.035,0.922,0.792
+IRM,XGB,0.942,0.046,0.918,0.772
+clinique+IRM,LR,0.981,0.011,0.934,0.879
+clinique+IRM,RF,0.966,0.03,0.938,0.824
+clinique+IRM,XGB,0.964,0.025,0.93,0.884
