@@ -1,0 +1,6 @@
+environment: local_cpu
+data_root: ./data
+artifacts_root: ./results
+device: cpu
+allow_remote_dataset: false
+max_workers: 1

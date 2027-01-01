@@ -1,0 +1,16 @@
+﻿{
+  "experiment": "MRI 2D frozen CNN evaluation on all TIFF slices",
+  "status": "blocked_before_inference",
+  "inference_executed": false,
+  "training_executed": false,
+  "checkpoint_modified": false,
+  "dataset_expected": "LGG MRI Segmentation / kaggle_3m",
+  "dataset_available_locally": false,
+  "blocking_reasons": [
+    "No local LGG TIFF images or kaggle_3m dataset directory was found.",
+    "PyTorch and torchvision are absent from the inspected Python environments."
+  ],
+  "available_data_csv_is_unrelated": "C:\\Users\\dell\\Downloads\\archive\\data.csv",
+  "available_data_csv_description": "569-row breast-cancer feature table; not LGG MRI data.",
+  "results_created": false
+}
